@@ -23,81 +23,81 @@ const RESOURCES = [
     "confidential": false,
     "contact": "911",
     "email": "",
-    "link": "",
-    "know": "TODO: note that calling 911 involves police, which some students may not feel safe with.",
-    "verified": false
+    "link": "https://www.911.gov/",
+    "know": "note that calling 911 involves police, which some students may not feel safe with.",
+    "verified": true
   },
   {
     "name": "Sacramento Police Department (City of Sacramento)",
     "category": "emergency",
     "provides": "Local police for the City of Sacramento.",
-    "bestFor": "TODO",
+    "bestFor": "People facing immediate danger, threats, violence, or situations requiring police assistance within the City of Sacramento.",
     "confidential": false,
     "contact": "Emergency: 911. Non-emergency: 916-264-5471. 5770 Freeport Boulevard, Suite 100, Sacramento, CA 95822",
     "email": "commresponse@pd.cityofsacramento.org",
     "link": "",
-    "know": "TODO",
-    "verified": false
+    "know": "This is a non-confidential service. Call 911 for emergencies and use the non-emergency number for situations that do not require an immediate response. This resource involves the police department.",
+    "verified": true
   },
   {
     "name": "988 Suicide & Crisis Lifeline",
     "category": "emergency",
     "provides": "Free, 24/7 suicide and crisis support.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Immediate support if you're experiencing suicidal thoughts, emotional distress, or a mental health crisis.",
+    "confidential": false,
     "contact": "Call or text 988",
     "email": "",
     "link": "",
-    "know": "TODO",
-    "verified": false
+    "know": "Calling will connect you to a  trained crisis counselor. This resource may keep transcripts or recordings of calls for up to 3 years, and will be required to call 911 if they believe it is an emergency.",
+    "verified": true
   },
   {
     "name": "Sacramento County Mental Health Crisis Intervention",
     "category": "emergency",
     "provides": "24/7 mental health crisis intervention.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "People experiencing a mental health crisis who need immediate assessment, intervention, or emotional support.",
+    "confidential": false,
     "contact": "1-888-881-4881 or (916) 875-1055",
     "email": "",
     "link": "",
-    "know": "TODO",
-    "verified": false
+    "know": "This service is available 24/7. Call to speak with a crisis professional who can help assess the situation and connect you with appropriate support. Ask about confidentiality before sharing personal information, HIPAA applies.",
+    "verified": true
   },
   {
     "name": "Well Space Health Suicide Prevention",
     "category": "emergency",
     "provides": "Suicide prevention services.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "People experiencing suicidal thoughts, emotional distress, or a mental health crisis who need immediate crisis support.",
+    "confidential": true,
     "contact": "916-368-3111",
     "email": "",
-    "link": "https://www.wellspacehealth.org/services-and-programs/",
-    "know": "TODO",
-    "verified": false
+    "link": "https://www.wellspacehealth.org/services-and-programs/crisis-system/",
+    "know": "This is a confidential, 24/7 suicide and mental health crisis support. You do not have to be suicidal to call. No call transcripts or recordings, HIPAA applies.",
+    "verified": true
   },
   {
     "name": "Student Health and Counseling Services (The WELL)",
     "category": "confidential",
     "provides": "Confidential counseling services. Appointments are made through the Sac State website.",
-    "bestFor": "TODO",
+    "bestFor": "Students seeking confidential counseling, emotional support, crisis counseling, or help processing harassment, discrimination, trauma, or LGBTQ+ related concerns.",
     "confidential": true,
     "contact": "(916) 278-6461 or (916) 278-9355",
     "email": "",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "link": "https://www.csus.edu/student-life/health-counseling/counseling/",
+    "know": "Counseling is confidential, but information may be disclosed when required by law. Students can schedule a consultation through the Patient Portal or by calling (916) 278-6461. Students experiencing an immediate crisis can walk in to Urgent Care at The WELL.",
+    "verified": true
   },
   {
     "name": "WEAVE Campus Advocate (Sac State)",
     "category": "confidential",
     "provides": "Survivor help and assistance with reporting.",
-    "bestFor": "TODO",
+    "bestFor": "Students who have experienced sexual assault, sexual harassment, dating or domestic violence, stalking, or human trafficking and want confidential support, advocacy, or help understanding reporting options.",
     "confidential": true,
-    "contact": "(916) 278-5850",
+    "contact": "(916) 278-5850 or WEAVE 24/7 hotline: (916) 920-2952",
     "email": "weave@csus.edu",
     "link": "",
-    "know": "TODO",
-    "verified": false
+    "know": "Support is free and confidential, and students can receive help whether or not they choose to make a formal report. The advocate can explain options, connect students with counseling or medical care, and accompany them when reporting.",
+    "verified": true
   },
   {
     "name": "PRIDE Student Resource Center",
