@@ -35,7 +35,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "Emergency: 911. Non-emergency: 916-264-5471. 5770 Freeport Boulevard, Suite 100, Sacramento, CA 95822",
     "email": "commresponse@pd.cityofsacramento.org",
-    "link": "",
+    "link": "https://www.cityofsacramento.gov/police",
     "know": "This is a non-confidential service. Call 911 for emergencies and use the non-emergency number for situations that do not require an immediate response. This resource involves the police department.",
     "verified": true
   },
@@ -47,7 +47,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "Call or text 988",
     "email": "",
-    "link": "",
+    "link": "https://www.988california.org/",
     "know": "Calling will connect you to a  trained crisis counselor. This resource may keep transcripts or recordings of calls for up to 3 years, and will be required to call 911 if they believe it is an emergency.",
     "verified": true
   },
@@ -59,7 +59,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "1-888-881-4881 or (916) 875-1055",
     "email": "",
-    "link": "",
+    "link": "N/A",
     "know": "This service is available 24/7. Call to speak with a crisis professional who can help assess the situation and connect you with appropriate support. Ask about confidentiality before sharing personal information, HIPAA applies.",
     "verified": true
   },
