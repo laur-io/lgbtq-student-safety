@@ -59,7 +59,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "1-888-881-4881 or (916) 875-1055",
     "email": "",
-    "link": "N/A",
+    "link": null,
     "know": "This service is available 24/7. Call to speak with a crisis professional who can help assess the situation and connect you with appropriate support. Ask about confidentiality before sharing personal information, HIPAA applies.",
     "verified": true
   },
@@ -95,7 +95,7 @@ const RESOURCES = [
     "confidential": true,
     "contact": "(916) 278-5850 or WEAVE 24/7 hotline: (916) 920-2952",
     "email": "weave@csus.edu",
-    "link": "",
+    "link": "https://www.weaveinc.org/weave-campus",
     "know": "Support is free and confidential, and students can receive help whether or not they choose to make a formal report. The advocate can explain options, connect students with counseling or medical care, and accompany them when reporting.",
     "verified": true
   },
@@ -107,7 +107,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "(916) 278-8720",
     "email": "",
-    "link": "",
+    "link": "https://www.csus.edu/student-affairs/centers-programs/pride-center/",
     "know": "Ask what information is private and whether contacting the center creates a formal report.",
     "verified": false
   },
