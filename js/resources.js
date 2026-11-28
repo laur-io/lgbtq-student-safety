@@ -15,9 +15,12 @@ function confTag(c) {
 }
 
 function card(r) {
+  // link: "https://..." shows a button link; link: null means no website, so the row is hidden;
+  // link: "" (empty) means still to find, so it shows TODO as a reminder.
   const link = r.link
     ? `<a href="${esc(r.link)}" target="_blank" rel="noopener noreferrer">Visit website<span class="sr"> (opens in a new tab)</span></a>`
     : 'TODO';
+  const siteRow = r.link === null ? '' : `<dt>Website</dt><dd>${link}</dd>`;
   return `<article class="res">
     <h3>${esc(r.name)}</h3>
     <p>${confTag(r.confidential)} ${r.verified ? '' : '<span class="tag verify">Not yet verified</span>'}</p>
@@ -26,7 +29,7 @@ function card(r) {
       <dt>Best for</dt><dd>${esc(r.bestFor)}</dd>
       <dt>Contact</dt><dd>${esc(r.contact)}</dd>
       ${r.email ? `<dt>Email</dt><dd><a href="mailto:${esc(r.email)}">${esc(r.email)}</a></dd>` : ''}
-      <dt>Website</dt><dd>${link}</dd>
+      ${siteRow}
       <dt>Before contacting</dt><dd>${esc(r.know)}</dd>
     </dl>
   </article>`;
