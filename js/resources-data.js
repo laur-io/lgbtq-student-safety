@@ -2,7 +2,7 @@
 // category must be one of the keys in CATEGORIES below.
 // Do NOT fill in phone numbers/links from memory: copy them from each official page,
 // then set verified: true and update LAST_UPDATED.
-const LAST_UPDATED = "11/27/2026";
+const LAST_UPDATED = "11/28/2026";
 
 const CATEGORIES = {
   emergency: "Emergency help",
@@ -44,7 +44,7 @@ const RESOURCES = [
     "category": "emergency",
     "provides": "Free, 24/7 suicide and crisis support.",
     "bestFor": "Immediate support if you're experiencing suicidal thoughts, emotional distress, or a mental health crisis.",
-    "confidential": false,
+    "confidential": true,
     "contact": "Call or text 988",
     "email": "",
     "link": "https://www.988california.org/",
@@ -109,7 +109,7 @@ const RESOURCES = [
     "email": "",
     "link": "https://www.csus.edu/student-affairs/centers-programs/pride-center/",
     "know": "Ask what information is private and whether contacting the center creates a formal report.",
-    "verified": false
+    "verified": true
   },
   {
     "name": "Title IX office (verify exact name)",
@@ -117,8 +117,8 @@ const RESOURCES = [
     "provides": "Handles discrimination and harassment based on sex.",
     "bestFor": "Students who want to understand or start a formal process.",
     "confidential": false,
-    "contact": "TODO",
-    "email": "",
+    "contact": "(916) 278-5770",
+    "email": "equalopportunity@csus.edu",
     "link": "",
     "know": "TODO: ask what happens after contact and whether you can ask questions without filing.",
     "verified": false
@@ -243,77 +243,77 @@ const RESOURCES = [
     "know": "TODO",
     "verified": false
   },
-  {
+{
     "name": "Sacramento LGBT Community Center",
     "category": "offcampus",
     "provides": "Supports health and wellness, advocates for equity and justice, and works to uplift our diverse and culturally rich LGBTQ+ community.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Housing services, drop-in questions, health and wellness, and community referrals.",
+    "confidential": true,
     "contact": "(916) 442-0185",
     "email": "info@saccenter.org",
     "link": "https://saccenter.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "Check hours and review appointment and program rules. A volunteering email is available for info.",
+    "verified": true
   },
-  {
+ {
     "name": "Lavender Library",
     "category": "offcampus",
     "provides": "Envisions a safe, inclusive, and supportive LGBTQ+ community in the Greater Sacramento region.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "TODO",
+    "bestFor": "Keeping banned books, preserving queer history, coming out support, and various events.",
+    "confidential": false,
+    "contact": "916-492-0558",
     "email": "",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "link": "https://www.lavenderlibrary.com/",
+    "know": "Check hours and browse existing resources first. It is fully volunteer-run, and the site has a separate link if you are interested in volunteering.",
+    "verified": true
   },
   {
     "name": "The Trevor Project",
     "category": "offcampus",
     "provides": "24/7 crisis intervention and suicide prevention for LGBTQ+ young people.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "TODO",
+    "bestFor": "Phone, text, and online support for emotional distress or suicidal thoughts.",
+    "confidential": true,
+    "contact": "24/7 crisis support: 1-866-488-7386. Crisis text: send START to 678-678. Admin/general inquiries: 212-695-8650",
     "email": "",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "link": "https://www.thetrevorproject.org/",
+    "know": "Take calming steps, find a private space, decide what to share, and understand the limits of confidentiality.",
+    "verified": true
   },
   {
     "name": "PFLAG",
     "category": "offcampus",
     "provides": "The nation's largest organization dedicated to supporting, educating, and advocating for LGBTQ+ people and those who love them.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "TODO",
-    "email": "",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "bestFor": "Peer-to-peer support, education, and advocacy.",
+    "confidential": true,
+    "contact": "(916) 978-0410",
+    "email": "contact@pflagsacramento.org",
+    "link": "https://pflag.org/",
+    "know": "Clarify your needs and gather basic facts and your goal for what you want help with.",
+    "verified": true
   },
   {
     "name": "GLAAD",
     "category": "offcampus",
     "provides": "The world's largest LGBTQ media advocacy organization. Increases media accountability and community engagement so that authentic LGBTQ stories are seen, heard, and actualized.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "TODO",
-    "email": "",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "bestFor": "Promoting fair and accurate portrayals of LGBTQ+ people to the public.",
+    "confidential": false,
+    "contact": "Email only",
+    "email": "info@glaad.org",
+    "link": "https://glaad.org/",
+    "know": "Prioritize immediate safety and record evidence first. The site logs your IP address for security when you use the contact form.",
+    "verified": true
   },
   {
     "name": "Sierra Health Foundation Mental Health Respite Service Programs",
     "category": "offcampus",
     "provides": "Mental health respite service programs.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Crisis de-escalation, peer and community support, recovery and next steps.",
+    "confidential": false,
     "contact": "916-993-7701",
     "email": "impact@shfcenter.org",
     "link": "http://www.shfcenter.org/rpc/programs",
-    "know": "TODO",
-    "verified": false
+    "know": "Verify eligibility requirements and gather basic medical information (such as insurance).",
+    "verified": true
   },
   {
     "name": "211 Sacramento",
