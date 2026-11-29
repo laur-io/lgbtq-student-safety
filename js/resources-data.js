@@ -2,7 +2,7 @@
 // category must be one of the keys in CATEGORIES below.
 // Do NOT fill in phone numbers/links from memory: copy them from each official page,
 // then set verified: true and update LAST_UPDATED.
-const LAST_UPDATED = "11/28/2026";
+const LAST_UPDATED = "11/29/2026";
 
 const CATEGORIES = {
   emergency: "Emergency help",
@@ -24,7 +24,7 @@ const RESOURCES = [
     "contact": "911",
     "email": "",
     "link": "https://www.911.gov/",
-    "know": "note that calling 911 involves police, which some students may not feel safe with.",
+    "know": "Calling 911 involves police, which some students may not feel safe with.",
     "verified": true
   },
   {
@@ -48,7 +48,7 @@ const RESOURCES = [
     "contact": "Call or text 988",
     "email": "",
     "link": "https://www.988california.org/",
-    "know": "Calling will connect you to a  trained crisis counselor. This resource may keep transcripts or recordings of calls for up to 3 years, and will be required to call 911 if they believe it is an emergency.",
+    "know": "Calling will connect you to a trained crisis counselor. This resource may keep transcripts or recordings of calls for up to 3 years, and will be required to call 911 if they believe it is an emergency.",
     "verified": true
   },
   {
@@ -112,51 +112,39 @@ const RESOURCES = [
     "verified": true
   },
   {
-    "name": "Title IX office (verify exact name)",
+    "name": "Office for Equal Opportunity (OEO)",
     "category": "reporting",
-    "provides": "Handles discrimination and harassment based on sex.",
-    "bestFor": "Students who want to understand or start a formal process.",
+    "provides": "Handles discrimination and harassment based on sex (Title IX).",
+    "bestFor": "Students who have experienced discrimination or harassment and want to understand their rights or explore reporting options.",
     "confidential": false,
     "contact": "(916) 278-5770",
     "email": "equalopportunity@csus.edu",
     "link": "",
-    "know": "TODO: ask what happens after contact and whether you can ask questions without filing.",
-    "verified": false
-  },
-  {
-    "name": "Office of Equal Opportunity (EOE)",
-    "category": "reporting",
-    "provides": "Receives reports of discrimination, harassment, and retaliation.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "(916) 278-5770",
-    "email": "equalopportunity@csus.edu",
-    "link": "",
-    "know": "TODO",
-    "verified": false
+    "know": "Students can explore their options and request support without filing a formal complaint. If confidentiality is a concern, consider speaking with a confidential campus resource first.",
+    "verified": true
   },
   {
     "name": "California Civil Rights Department (formerly Department of Fair Employment and Housing)",
     "category": "reporting",
     "provides": "Information on California guidance for employers, or to file a discrimination complaint against an employer or housing provider.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Students who have experienced discrimination, harassment, or hate-motivated violence and want to explore reporting options outside of the university.",
+    "confidential": false,
     "contact": "1-800-884-1684",
-    "email": "",
+    "email": "contact.center@calcivilrights.ca.gov",
     "link": "https://calcivilrights.ca.gov/",
-    "know": "TODO",
-    "verified": false
+    "know": "Filing a complaint is free and does not require a lawyer. Information may be shared during an investigation. Filing deadlines apply, and CRD can only investigate complaints that fall within its legal authority.",
+    "verified": true
   },
   {
     "name": "U.S. Department of Education, Office for Civil Rights",
     "category": "reporting",
     "provides": "Information on policy guidance for universities, or to file a discrimination complaint against an institution. Complaint forms can be filled out online.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Students who have experienced discrimination at school or believe their university has failed to adequately address discrimination or harassment.",
+    "confidential": false,
     "contact": "800-421-3481",
     "email": "ocr@ed.gov",
     "link": "https://www.ed.gov/about/ed-offices/ocr",
-    "know": "TODO",
+    "know": "Students do not need to report to their university before filing a complaint with OCR. Complaints generally must be filed within 180 days of the discrimination. Personal information may need to be disclosed during an investigation, and OCR does not provide personal legal representation.",
     "verified": false
   },
   {
@@ -199,51 +187,51 @@ const RESOURCES = [
     "name": "National Domestic Violence Hotline",
     "category": "offcampus",
     "provides": "Domestic violence support.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "1-800-799-SAFE (7233)",
+    "bestFor": "Students experiencing dating or domestic violence, emotional abuse, or controlling relationships, regardless of gender identity or sexual orientation.",
+    "confidential": true,
+    "contact": "1-800-799-7233 or text START to 88788. Live chat is also available through the website.",
     "email": "",
     "link": "https://www.thehotline.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "Support is free, confidential, and available 24/7. Advocates are mandatory reporters when legally required, including certain situations involving minors. Students who are concerned about their online activity being monitored should use a safe device when seeking support.",
+    "verified": true
   },
   {
     "name": "RAINN National Sexual Assault Hotline",
     "category": "offcampus",
     "provides": "Rape, Abuse, and Incest National Network. Sexual assault support by phone or online chat.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "1-800-656-HOPE (4673). Online chat: https://hotline.rainn.org/online",
+    "bestFor": "Students who have experienced sexual assault or abuse, regardless of gender identity or sexual orientation, and individuals supporting survivors.",
+    "confidential": true,
+    "contact": "(800) 656-4673 or text HOPE to 64673. Online chat is also available.",
     "email": "",
     "link": "https://www.rainn.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "Support is free and available 24/7 in English and Spanish. Survivors can receive help regardless of when the incident occurred or whether they choose to report it. Confidentiality may have legally required exceptions.",
+    "verified": true
   },
   {
     "name": "One Father's Love",
     "category": "offcampus",
     "provides": "List of local domestic violence shelters.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "TODO",
+    "bestFor": "Students experiencing domestic or relationship violence who are looking for support in the Sacramento area.",
+    "confidential": false,
+    "contact": "Contact individual organizations through the website's directory.",
     "email": "",
     "link": "http://onefatherslove.com/domesticviolence.aspx",
-    "know": "TODO",
-    "verified": false
+    "know": "This website is a resource directory, not a direct support service. Confidentiality, eligibility, and costs vary between organizations. Confirm these details before sharing personal information.",
+    "verified": true
   },
   {
     "name": "Deaf SAFE",
     "category": "offcampus",
     "provides": "Accessible support for Deaf persons who have experienced sexual assault.",
     "bestFor": "Deaf persons who have experienced sexual assault.",
-    "confidential": null,
+    "confidential": false,
     "contact": "(916) 349-7500",
     "email": "info@norcalcenter.org",
     "link": "https://www.norcalcenter.org/deafsafe/",
-    "know": "TODO",
-    "verified": false
+    "know": "Services are designed for Deaf and hard-of-hearing survivors. Advocates respect survivors' decisions and provide support without pressuring them to report. Services are available Monday–Friday, 8:30 AM–5 PM. Ask about confidentiality and mandatory reporting requirements before sharing personal information.",
+    "verified": true
   },
-{
+  {
     "name": "Sacramento LGBT Community Center",
     "category": "offcampus",
     "provides": "Supports health and wellness, advocates for equity and justice, and works to uplift our diverse and culturally rich LGBTQ+ community.",
@@ -255,7 +243,7 @@ const RESOURCES = [
     "know": "Check hours and review appointment and program rules. A volunteering email is available for info.",
     "verified": true
   },
- {
+  {
     "name": "Lavender Library",
     "category": "offcampus",
     "provides": "Envisions a safe, inclusive, and supportive LGBTQ+ community in the Greater Sacramento region.",
@@ -319,36 +307,36 @@ const RESOURCES = [
     "name": "211 Sacramento",
     "category": "offcampus",
     "provides": "Information and referral to a wide variety of community resources based on individual needs.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Students seeking local resources for housing, food insecurity, financial assistance, mental health support, or legal services who may not know where to turn.",
+    "confidential": true,
     "contact": "211 or 1 (800) 500-4931",
     "email": "",
     "link": "https://www.211sacramento.org/211/",
-    "know": "TODO",
-    "verified": false
+    "know": "Services are free, confidential, and available 24/7 in multiple languages. 211 connects individuals with appropriate resources rather than directly providing most services. Eligibility, costs, and confidentiality may vary between referred organizations.",
+    "verified": true
   },
   {
     "name": "California Department of Veterans Affairs",
     "category": "offcampus",
     "provides": "Veterans services.",
-    "bestFor": "TODO",
-    "confidential": null,
-    "contact": "916-653-2573",
+    "bestFor": "Student veterans, including LGBTQ+ veterans, and military families seeking assistance or information about their benefits.",
+    "confidential": false,
+    "contact": "916-653-2573. Email form: https://www.calvet.ca.gov/Pages/contact-us-by-email.aspx",
     "email": "",
     "link": "https://www.calvet.ca.gov/",
-    "know": "Contact by email form: https://www.calvet.ca.gov/Pages/contact-us-by-email.aspx",
-    "verified": false
+    "know": "Eligibility varies depending on the service and military service history. Some programs may require documentation of military service. Ask about confidentiality before sharing sensitive personal information.",
+    "verified": true
   },
   {
     "name": "California Department of Rehabilitation",
     "category": "offcampus",
     "provides": "Employment and independent living support for people with disabilities.",
-    "bestFor": "TODO",
-    "confidential": null,
+    "bestFor": "Students with physical, mental, or learning disabilities who need support accessing employment or becoming more independent.",
+    "confidential": false,
     "contact": "916-324-1313 or 1-800-952-5544 (TTY)",
     "email": "",
     "link": "https://www.dor.ca.gov/",
-    "know": "TODO",
+    "know": "Some services require an eligibility assessment and disability documentation. Personal information is protected but may be shared when legally authorized or necessary to provide services.",
     "verified": false
   },
   {
@@ -356,11 +344,11 @@ const RESOURCES = [
     "category": "offcampus",
     "provides": "Assists victims/survivors who are overseas with local and/or US-based resources for victims of crime, including local legal representation.",
     "bestFor": "Victims/survivors who are overseas.",
-    "confidential": null,
+    "confidential": false,
     "contact": "From the US or Canada: 1-888-407-4747. From overseas: +1-202-501-4444",
     "email": "",
     "link": "https://travel.state.gov/content/passports/en/emergencies.html",
-    "know": "TODO",
-    "verified": false
+    "know": "Services primarily assist U.S. citizens abroad. Contact the nearest U.S. embassy or consulate for assistance. Local laws may affect available support, particularly for LGBTQ+ individuals. Ask about confidentiality before sharing sensitive information.",
+    "verified": true
   }
 ];
