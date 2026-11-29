@@ -145,7 +145,7 @@ const RESOURCES = [
     "email": "ocr@ed.gov",
     "link": "https://www.ed.gov/about/ed-offices/ocr",
     "know": "Students do not need to report to their university before filing a complaint with OCR. Complaints generally must be filed within 180 days of the discrimination. Personal information may need to be disclosed during an investigation, and OCR does not provide personal legal representation.",
-    "verified": false
+    "verified": true
   },
   {
     "name": "WEAVE (community, 24/7)",
@@ -337,7 +337,7 @@ const RESOURCES = [
     "email": "",
     "link": "https://www.dor.ca.gov/",
     "know": "Some services require an eligibility assessment and disability documentation. Personal information is protected but may be shared when legally authorized or necessary to provide services.",
-    "verified": false
+    "verified": true
   },
   {
     "name": "U.S. Department of State, Office of Overseas Citizens Services",
