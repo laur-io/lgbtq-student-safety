@@ -4,7 +4,10 @@ const confSel = document.getElementById('conf');
 const search = document.getElementById('q');
 document.getElementById('updated').textContent = LAST_UPDATED;
 
-Object.entries(CATEGORIES).forEach(([k, v]) => catSel.add(new Option(v, k)));
+// Only list categories that have at least one resource, so no filter option leads to an empty page
+Object.entries(CATEGORIES)
+  .filter(([k]) => RESOURCES.some(r => r.category === k))
+  .forEach(([k, v]) => catSel.add(new Option(v, k)));
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
