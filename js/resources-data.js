@@ -152,12 +152,12 @@ const RESOURCES = [
     "category": "offcampus",
     "provides": "24/7 advocacy services for anyone who has experienced sexual assault, domestic/dating violence, or stalking.",
     "bestFor": "Anyone who has experienced sexual assault, domestic/dating violence, or stalking.",
-    "confidential": null,
+    "confidential": true,
     "contact": "916-920-2952",
     "email": "info@weaveinc.org",
     "link": "http://www.weaveinc.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "All optional: think about your immediate safety, which form of contact you want, and make sure you want to officially report.",
+    "verified": true
   },
   {
     "name": "Sacramento Regional Family Justice Center",
@@ -168,20 +168,20 @@ const RESOURCES = [
     "contact": "(916) 875-HOPE (4673)",
     "email": "",
     "link": "http://www.hopethriveshere.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "Check hours before calling or visiting in person. No appointment is needed.",
+    "verified": true
   },
   {
-    "name": "My Sister's House",
+   "name": "My Sister's House",
     "category": "offcampus",
     "provides": "Services for Asian, Pacific Islander, and other underserved women and children who have experienced sexual assault, domestic violence, or human trafficking.",
     "bestFor": "Asian, Pacific Islander, and other underserved women and children.",
-    "confidential": null,
+    "confidential": true,
     "contact": "916-428-3271",
     "email": "info@my-sisters-house.org",
     "link": "http://www.my-sisters-house.org/",
-    "know": "TODO",
-    "verified": false
+    "know": "Find a safe space to make contact, and fully understand the needs and priorities you want help with.",
+    "verified": true
   },
   {
     "name": "National Domestic Violence Hotline",
