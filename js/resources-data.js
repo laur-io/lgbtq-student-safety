@@ -119,7 +119,7 @@ const RESOURCES = [
     "confidential": false,
     "contact": "(916) 278-5770",
     "email": "equalopportunity@csus.edu",
-    "link": "",
+    "link": "https://www.csus.edu/people-climate/office-equal-opportunity/",
     "know": "Students can explore their options and request support without filing a formal complaint. If confidentiality is a concern, consider speaking with a confidential campus resource first.",
     "verified": true
   },
