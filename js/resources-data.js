@@ -145,7 +145,7 @@ const RESOURCES = [
     "email": "ocr@ed.gov",
     "link": "https://www.ed.gov/about/ed-offices/ocr",
     "know": "Students do not need to report to their university before filing a complaint with OCR. Complaints generally must be filed within 180 days of the discrimination. Personal information may need to be disclosed during an investigation, and OCR does not provide personal legal representation.",
-    "verified": true
+    "verified": false
   },
   {
     "name": "WEAVE (community, 24/7)",
@@ -172,7 +172,7 @@ const RESOURCES = [
     "verified": true
   },
   {
-   "name": "My Sister's House",
+    "name": "My Sister's House",
     "category": "offcampus",
     "provides": "Services for Asian, Pacific Islander, and other underserved women and children who have experienced sexual assault, domestic violence, or human trafficking.",
     "bestFor": "Asian, Pacific Islander, and other underserved women and children.",
@@ -233,7 +233,7 @@ const RESOURCES = [
   },
   {
     "name": "Sacramento LGBT Community Center",
-    "category": "offcampus",
+    "category": "peer",
     "provides": "Supports health and wellness, advocates for equity and justice, and works to uplift our diverse and culturally rich LGBTQ+ community.",
     "bestFor": "Housing services, drop-in questions, health and wellness, and community referrals.",
     "confidential": true,
@@ -245,7 +245,7 @@ const RESOURCES = [
   },
   {
     "name": "Lavender Library",
-    "category": "offcampus",
+    "category": "peer",
     "provides": "Envisions a safe, inclusive, and supportive LGBTQ+ community in the Greater Sacramento region.",
     "bestFor": "Keeping banned books, preserving queer history, coming out support, and various events.",
     "confidential": false,
@@ -269,7 +269,7 @@ const RESOURCES = [
   },
   {
     "name": "PFLAG",
-    "category": "offcampus",
+    "category": "peer",
     "provides": "The nation's largest organization dedicated to supporting, educating, and advocating for LGBTQ+ people and those who love them.",
     "bestFor": "Peer-to-peer support, education, and advocacy.",
     "confidential": true,
@@ -337,7 +337,7 @@ const RESOURCES = [
     "email": "",
     "link": "https://www.dor.ca.gov/",
     "know": "Some services require an eligibility assessment and disability documentation. Personal information is protected but may be shared when legally authorized or necessary to provide services.",
-    "verified": true
+    "verified": false
   },
   {
     "name": "U.S. Department of State, Office of Overseas Citizens Services",
